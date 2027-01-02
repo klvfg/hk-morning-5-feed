@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hong Kong News 10 minutes</title>
+  <link rel="alternate" type="application/rss+xml" title="Hong Kong News 10 minutes" href="feed.xml" />
+  <style>
+    :root { color-scheme: dark; }
+    body {
+      margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Noto Sans HK", "PingFang HK", sans-serif;
+      background: linear-gradient(180deg, #081024 0%, #0f1c38 100%);
+      color: #f8fafc; min-height: 100vh; padding: 24px 16px 48px;
+    }
+    main { max-width: 760px; margin: 0 auto; }
+    .hero { display: flex; gap: 20px; align-items: center; flex-wrap: wrap; margin-bottom: 24px; }
+    .hero img { width: 132px; height: 132px; border-radius: 20px; border: 1px solid rgba(56,189,248,.35); }
+    h1 { margin: 0 0 8px; font-size: 1.65rem; color: #f5be41; }
+    .sub { margin: 0 0 12px; color: #cbd5e1; line-height: 1.5; font-size: 0.96rem; }
+    .rss-box {
+      background: rgba(17,29,54,.92); border: 1px solid rgba(56,189,248,.35);
+      border-radius: 16px; padding: 14px 16px; margin-bottom: 24px;
+    }
+    .rss-row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-top: 8px; }
+    code {
+      background: rgba(15,23,42,.9); color: #38bdf8; padding: 8px 10px; border-radius: 8px;
+      font-size: 0.85rem; word-break: break-all; flex: 1;
+    }
+    button, .btn {
+      background: #38bdf8; color: #081024; border: none; border-radius: 8px;
+      padding: 8px 14px; font-weight: 700; cursor: pointer; text-decoration: none; font-size: 0.9rem;
+    }
+    .hint { margin: 10px 0 0; font-size: 0.84rem; color: #94a3b8; line-height: 1.45; }
+    .card {
+      background: rgba(17,29,54,.88); border: 1px solid rgba(148,163,184,.2);
+      border-radius: 16px; padding: 16px 18px; margin-bottom: 14px;
+    }
+    .meta { color: #38bdf8; font-size: 0.82rem; font-weight: 600; margin-bottom: 6px; }
+    h2 { margin: 0 0 8px; font-size: 1.08rem; line-height: 1.4; }
+    .desc { margin: 0 0 12px; color: #cbd5e1; font-size: 0.88rem; line-height: 1.5; white-space: pre-line; }
+    audio { width: 100%; height: 40px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="hero">
+      <img src="cover.jpg" alt="Hong Kong News 10 minutes" />
+      <div style="flex:1; min-width:220px;">
+        <h1>Hong Kong News 10 minutes</h1>
+        <p class="sub">每 6 小時更新（06:00 / 12:00 / 18:00 / 00:00 HKT，每日 4 節）10 分鐘香港廣東話新聞財經 Podcast — 港聞、財經、港股、美股表現、港股 ADR、科技、娛樂重點速報。</p>
+      </div>
+    </header>
+    <section class="rss-box">
+      <strong>RSS Feed（YouTube Music / Google Home / Apple Podcasts）</strong>
+      <div class="rss-row">
+        <code id="rssUrl">https://klvfg.github.io/hk-morning-5-feed/feed.xml</code>
+        <button onclick="navigator.clipboard.writeText(document.getElementById('rssUrl').textContent).then(()=>this.textContent='已複製')">複製 RSS</button>
+        <a class="btn" href="feed.xml">開啟 XML</a>
+      </div>
+      <p class="hint">YouTube Music → Library → Podcasts → Add podcast → Add a podcast by RSS feed，貼上以上連結即可每 6 小時（06:00 / 12:00 / 18:00 / 00:00 HKT，每日 4 節）自動更新並配合 Google Home Routine 定時播放。</p>
+    </section>
+    <section>
+      <article class="card">
+        <div class="meta">2027-01-03 06:00 HKT · 08:31 · 7.8 MB</div>
+        <h2>【Hong Kong News 10 minutes】1月3日 06:00｜三間巴士今起加價、foodpanda洩逾6萬人資料｜中東戰事升級油價破90美元｜恒大地產裁定破產｜叱咤餘波</h2>
+        <p class="desc">《Hong Kong News 10 minutes｜香港新聞10分鐘》2027年1月3日（星期日） 06:00 HKT
+
+2027年1月3日早晨新聞焦點：三間巴士公司今日起加價，foodpanda香港發生資料外洩事故影響逾六萬人。國際方面，美以伊衝突急劇升溫刺激油價飆升，廣州法院裁定中國恒大地產破產，韓國全年出口創53年最大升幅；娛樂圈則有叱咤頒獎禮連場熱話及佘詩曼沽貨消息。
+
+⏱️ 節目時間軸：
+00:00 開場白
+00:25 香港重點新聞
+02:13 財經與宏觀經濟
+05:21 中東戰事與國際局勢
+06:48 娛樂熱話
+08:06 收尾總結
+
+---
+資料來源：香港電台 RTHK、Google 新聞香港版、Yahoo Fina…</p>
+        <audio controls preload="none" src="episodes/Hong_Kong_News_10min_2027-01-03_0600.mp3"></audio>
+      </article>
+      <article class="card">
+        <div class="meta">2027-01-03 00:00 HKT · 09:39 · 8.8 MB</div>
+        <h2>【Hong Kong News 10 minutes】1月3日 00:00｜油價破90美元恒大地產破產！foodpanda逾6萬人資料外洩｜叱咤熱話與iPhone漏洞警告</h2>
+        <p class="desc">《Hong Kong News 10 minutes｜香港新聞10分鐘》2027年1月3日（星期日） 00:00 HKT
+
+《香港新聞10分鐘》2027年1月3日午夜節，阿晴同阿朗同大家盤點過去一日嘅香港同國際焦點。本地留意foodpanda香港逾6.1萬人資料外洩、食環署「方圓行動」嚴打網購包裹阻街及破邊洲預約爽約情況；財經因應港美股市休市，集中拆解美匯升穿107、美債息5.2厘、布油破90美元、金價回顧、恒大地產裁定破產及韓國出口破紀錄，並送上iPhone保安警告與叱咤頒獎禮最新熱話。
+
+⏱️ 節目時間軸：
+00:00 午夜開場
+00:33 香港重點新聞
+02:40 財經與宏觀經濟
+05:57 科技焦點
+07:40 娛樂話題
+0…</p>
+        <audio controls preload="none" src="episodes/Hong_Kong_News_10min_2027-01-03_0000.mp3"></audio>
+      </article>
+      <article class="card">
+        <div class="meta">2027-01-02 14:00 HKT · 09:45 · 8.9 MB</div>
+        <h2>【Hong Kong News 10 minutes】1月2日 14:00｜葵涌氣體爆炸巴士明加價｜美股休市油價飆恒大破產｜叱咤戰況周子瑜單飛</h2>
+        <p class="desc">《Hong Kong News 10 minutes｜香港新聞10分鐘》2027年1月2日（星期六） 14:00 HKT
+
+2027年1月2日午間《香港新聞10分鐘》同你速覽葵涌氣體維修爆炸及電暖氈起火意外、聽日生效嘅專營巴士加價與元旦過關人流。財經方面，美股元旦休市，我哋回顧大除夕收市、油價急升、美債息升上5.2厘、恒大地產破產同韓國出口大爆發，再睇iPhone零點擊漏洞、全AI跨年晚會、叱咤頒獎禮大熱話題與周子瑜宣布單飛。
+
+⏱️ 節目時間軸：
+00:00 開場重點
+00:33 香港重點新聞
+02:51 財經與美股
+06:04 科技焦點
+07:42 娛樂話題
+09:14 收尾總結
+
+📊 美股數據撮要：
+（美股剛過去一晚休市，以下…</p>
+        <audio controls preload="none" src="episodes/Hong_Kong_News_10min_2027-01-02_1400.mp3"></audio>
+      </article>
+      <article class="card">
+        <div class="meta">2027-01-02 06:00 HKT · 08:43 · 8.0 MB</div>
+        <h2>【Hong Kong News 10 minutes】1月2日 06:00｜訪港旅客去年升11%超預期｜美股2026年收官連跌四日油價急升｜3.5億部iPhone或面臨零點擊風險｜叱咤MC泳兒首奪男…</h2>
+        <p class="desc">《Hong Kong News 10 minutes｜香港新聞10分鐘》2027年1月2日（星期六） 06:00 HKT
+
+2027年1月2日早晨《香港新聞10分鐘》與您回顧去年訪港旅客達5549萬人次超預期、社區藥物名冊運作暢順及方圓行動執法。財經焦點解讀2026年最後交易日美股收市、油價與債息急升、恒指與ADR表現，並帶來iPhone零點擊安全風險、港安醫院資料外洩及叱咤頒獎禮等熱話。
+
+⏱️ 節目時間軸：
+00:00 開場白與今日重點
+00:28 香港重點新聞
+02:32 財經焦點：美股油價、恒指與ADR
+05:22 科技與資訊安全焦點
+07:00 娛樂熱話：叱咤2026與天王跨年騷
+08:18 結語與下節預告
+
+📊 美股及港…</p>
+        <audio controls preload="none" src="episodes/Hong_Kong_News_10min_2027-01-02_0600.mp3"></audio>
+      </article>
+      <article class="card">
+        <div class="meta">2026-12-31 · 04:10 · 5.7 MB</div>
+        <h2>【香港晨早5分鐘】12月31日｜美股齊跌道指失五萬！聯儲局官員撐加息 港股ADR偏軟｜紅磡5000架無人機｜Meta AI風波</h2>
+        <p class="desc">《香港晨早5分鐘》2026年12月31日（星期四）
+
+2026年除夕《香港晨早5分鐘》同大家一齊睇盡本地同國際大事。美股三大指數齊跌，道指失守五萬點關口，聯儲局會議紀錄顯示幾乎所有官員支持加息；港股期指結算日造好但ADR普遍低水。另外仲有紅磡5000架無人機匯演、假冒外勞中介騙案、Meta AI總監風波同娛樂圈熱話。
+
+⏱️ 節目時間軸：
+00:00 除夕早晨開場
+00:17 香港重點新聞
+01:12 財經美股與港股ADR
+02:38 科技與數碼焦點
+03:19 娛樂圈熱話
+03:56 除夕結語
+
+📊 美股及港股數據撮要：
+• 道指：49,962.51（-0.98%）
+• 納指：24,729.82（-0.83%）
+• 標普500：7…</p>
+        <audio controls preload="none" src="episodes/HK_Morning_5min_2026-12-31.mp3"></audio>
+      </article>
+      <article class="card">
+        <div class="meta">2026-12-30 · 04:11 · 5.7 MB</div>
+        <h2>【香港晨早5分鐘】12月30日｜金管局貼現窗投放353億！美股偏軟比亞迪ADR逆市高水｜理大量子網＋阿Lam紅館加場</h2>
+        <p class="desc">《香港晨早5分鐘》2026年12月30日（星期三）
+
+今朝《香港晨早5分鐘》同大家跟進金管局貼現窗投放353億元及渣打服務恢復消息，並睇勻醫管局收費改革成效同瑪麗醫院新大樓安排。財經方面拆解隔夜美股三大指數走勢、七大科技股表現、恒指與港股ADR溢價折讓，以及內地2027年以舊換新政策。最後仲有理大量子加密網、AI私隱爭議，以及阿Lam沙麗紅館加場同《寒戰1995：終章》定檔焦點。
+
+⏱️ 節目時間軸：
+00:00 開場白
+00:16 香港重點新聞
+01:13 財經、美股與港股ADR
+02:38 科技焦點
+03:20 娛樂話題
+03:57 結尾總結
+
+📊 美股及港股數據撮要：
+• 道指：50,455.94（-0.05%）
+• 納指：2…</p>
+        <audio controls preload="none" src="episodes/HK_Morning_5min_2026-12-30.mp3"></audio>
+      </article>
+      <article class="card">
+        <div class="meta">2026-12-29 · 04:33 · 6.2 MB</div>
+        <h2>【香港晨早5分鐘】12月29日｜飛鵝山斜坡倒塌揭違例工程｜金管局貼現窗投353億｜美打擊古巴兼AI晶片管制</h2>
+        <p class="desc">《香港晨早5分鐘》2026年12月29日（星期二）
+
+今日《香港晨早5分鐘》同大家速報飛鵝山私人斜坡倒塌致命意外同天水圍非法加油站最新跟進，再拆解美股受古巴局勢及AI晶片管制法案影響後嘅最新收市表現、港股ADR動向同金管局貼現窗放水逾353億港元。仲有內銀加碼網安支出防AI黑客同貼身防騙食安生活提醒。
+
+⏱️ 節目時間軸：
+00:00 晨早開場
+00:17 香港重點新聞
+01:13 財經、美股與港股ADR
+02:57 科技焦點與國際動態
+03:43 娛樂消息及生活提醒
+04:19 結語
+
+📊 美股及港股數據撮要：
+• 道指：50,481.92（-0.11%）
+• 納指：25,090.63（-0.38%）
+• 標普500：7,418.…</p>
+        <audio controls preload="none" src="episodes/HK_Morning_5min_2026-12-29.mp3"></audio>
+      </article>
+      <article class="card">
+        <div class="meta">2026-12-28 · 04:05 · 5.6 MB</div>
+        <h2>【香港晨早5分鐘】12月28日｜入冬最低8.8度！聖誕逾109萬人次出入境｜美股全升周四迎聯儲局紀錄｜馬斯克預測AI明年超人類｜張天賦奪勁爆男金</h2>
+        <p class="desc">《香港晨早5分鐘》2026年12月28日（星期一）
+
+2026年12月28日《香港晨早5分鐘》同大家跟進寒冷天氣警告下入冬最低8.8度、聖誕長周末逾109萬人次出入境及國泰航班轉飛成都消息。財經方面回顧對上一個交易日平安夜美股三大指數及恒指收市表現，拆解港股ADR及本周聯儲局議息紀錄焦點，並帶來馬斯克AI預測、房協AI查富戶及新城勁爆頒獎禮結果。
+
+⏱️ 節目時間軸：
+00:00 開場白
+00:18 香港重點新聞
+01:11 財經美股與港股ADR
+02:32 科技焦點
+03:18 娛樂話題
+03:51 結尾祝福
+
+📊 美股及港股數據撮要：
+• 道指：50,539.15（+0.86%）
+• 納指：25,187.15（+0.63%）
+•…</p>
+        <audio controls preload="none" src="episodes/HK_Morning_5min_2026-12-28.mp3"></audio>
+      </article>
+      <article class="card">
+        <div class="meta">2026-12-27 · 04:20 · 6.0 MB</div>
+        <h2>【香港晨早5分鐘】12月27日｜今朝入冬最低9度！美股港股上日齊升、AI晶片轉運風波、劉德華紅館星級嘉賓</h2>
+        <p class="desc">《香港晨早5分鐘》2026年12月27日（星期日）
+
+今日係2026年12月27日星期日，天文台截至朝早六點半錄得最低9度，創入冬以來最低紀錄，加上聖誕長周末出入境人次逾110萬，我哋同大家一齊睇晒最新天氣同民生消息。財經方面由於適逢週末及假期，阿朗會同大家總結港股及美股上一個交易日收市表現、港股ADR動態及內地最新政策，再傾埋科技晶片焦點同娛樂圈熱話。
+
+⏱️ 節目時間軸：
+00:00 開場白
+00:19 香港重點新聞
+01:12 財經、美股與港股ADR
+02:44 科技焦點
+03:29 娛樂話題
+04:05 結尾
+
+📊 美股及港股數據撮要：
+• 道指：50,539.15（+0.86%）
+• 納指：25,187.15（+0.63%…</p>
+        <audio controls preload="none" src="episodes/HK_Morning_5min_2026-12-27.mp3"></audio>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
